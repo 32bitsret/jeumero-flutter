@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Jeumero update feed (Sparkle "appcast"), read in-app by the `upgrader` package.
+  Edit this file to control the in-app update prompt WITHOUT shipping a build:
+
+    * Bump sparkle:shortVersionString + sparkle:version to the latest STORE
+      version to nudge users on older versions.
+    * A plain <item> shows a DISMISSIBLE "Update available" notice.
+    * To FORCE an update (hide Later/Ignore), add inside that <item>:
+          <sparkle:tags><sparkle:criticalUpdate/></sparkle:tags>
+
+  App reads: https://raw.githubusercontent.com/32bitsret/jeumero-flutter/main/appcast.xml
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Jeumero</title>
+    <link>https://jeumero.com</link>
+    <description>Jeumero app update feed</description>
+    <language>en</language>
+
+    <!-- iOS (App Store) -->
+    <item>
+      <title>1.0.0</title>
+      <description><![CDATA[Latest version of Jeumero.]]></description>
+      <pubDate>Fri, 26 Jun 2026 12:00:00 +0000</pubDate>
+      <enclosure
+        url="https://apps.apple.com/app/id6783917337"
+        sparkle:os="ios"
+        sparkle:version="7"
+        sparkle:shortVersionString="1.0.0" />
+      <!-- Force example: <sparkle:tags><sparkle:criticalUpdate/></sparkle:tags> -->
+    </item>
+
+    <!-- Android (Google Play) -->
+    <item>
+      <title>1.0.0</title>
+      <description><![CDATA[Latest version of Jeumero.]]></description>
+      <pubDate>Fri, 26 Jun 2026 12:00:00 +0000</pubDate>
+      <enclosure
+        url="https://play.google.com/store/apps/details?id=app.everydaymoney.numero"
+        sparkle:os="android"
+        sparkle:version="7"
+        sparkle:shortVersionString="1.0.0" />
+      <!-- Force example: <sparkle:tags><sparkle:criticalUpdate/></sparkle:tags> -->
+    </item>
+  </channel>
+</rss>
